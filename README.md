@@ -82,9 +82,9 @@ Each standalone package below extracts a generic, zero-private-IP building block
 ---
 
 
-## 4A. Complete 18-Repo Master Index
+## 4A. Complete 22-Repo Master Index
 
-This index lists all **18 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
+This index lists all **22 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
 
 | # | Public repository | What a reviewer can study | Live mapping | Verified tests | GitHub Actions CI on main |
 | --- | --- | --- | --- | --- | --- |
@@ -106,6 +106,10 @@ This index lists all **18 public proof repositories** under lois4801, with live 
 | 16 | [**safety-kpi-compliance-bi**](https://github.com/lois4801/safety-kpi-compliance-bi) | Synthetic safety Key Performance Indicators (KPIs): Total Recordable Incident Rate (TRIR), Days Away, Restricted or Transferred (DART), contractor compliance, leadership rollups, and Power BI Data Analysis Expressions (DAX) | Standalone synthetic project | 18/18 pytest | Passing |
 | 17 | [**data-quality-profiling-ml**](https://github.com/lois4801/data-quality-profiling-ml) | Automated data profiling, Data Quality (DQ) rules, and synthetic wine quality classification with NumPy, SciPy, Matplotlib, and scikit-learn | Standalone synthetic project | 14/14 pytest | Passing |
 | 18 | [**executive-bi-financial-analytics**](https://github.com/lois4801/executive-bi-financial-analytics) | Synthetic executive and mortgage analytics: Loan-to-Value (LTV) by income, process bottlenecks, and Tableau, Power BI, and Looker Studio schemas | Standalone synthetic project | 14/14 pytest | Passing |
+| 19 | [**mcp-server-otel-tracing**](https://github.com/lois4801/mcp-server-otel-tracing) | Secured Model Context Protocol (MCP) server: JSON-RPC 2.0 tool, resource, and prompt registry, scoped bearer permission checks, untrusted-output sanitization, bounded agent loop with Human-in-the-Loop (HITL) approval, OpenTelemetry (OTel) Generative AI (GenAI) tracing, and structured output repair | Standalone synthetic project | 23/23 pytest | Passing |
+| 20 | [**onnx-model-serving-quantization**](https://github.com/lois4801/onnx-model-serving-quantization) | Model serving and inference optimization: Open Neural Network Exchange (ONNX)-style export, FP32 vs. FP16 vs. INT8 Post-Training Quantization (PTQ) comparison, dynamic micro-batching, and throughput vs. p50/p95/p99 latency benchmarks | Standalone synthetic project | 16/16 pytest | Passing |
+| 21 | [**mlops-feature-registry-ab-experimentation**](https://github.com/lois4801/mlops-feature-registry-ab-experimentation) | Machine Learning Operations (MLOps) lifecycle: point-in-time Feature Store, Model Registry with lineage and rollback, Population Stability Index (PSI) drift and shadow evaluation, and A/B statistics including Sample Ratio Mismatch (SRM) and Controlled-experiment Using Pre-Experiment Data (CUPED) | Standalone synthetic project | 16/16 pytest | Passing |
+| 22 | [**fde-enterprise-cdc-webhook-sync**](https://github.com/lois4801/fde-enterprise-cdc-webhook-sync) | Forward Deployed Engineering (FDE) webhook and Change-Data-Capture (CDC) integration: HMAC-SHA256 verification, idempotency, Dead-Letter Queue (DLQ) replay, schema-drift adapters, Customer Relationship Management (CRM) / Enterprise Resource Planning (ERP) reconciliation, Architecture Decision Records (ADRs), and a zero-downtime cutover runbook | Standalone synthetic project | 16/16 pytest | Passing |
 
 The commercial Lodeeka applications stay private. These public repositories contain the generic utility layer only, with no private Lodeeka source code, credentials, or customer data.
 
@@ -113,7 +117,7 @@ The commercial Lodeeka applications stay private. These public repositories cont
 
 ## 4B. Earlier Analytics, GIS, Business Intelligence, and AWS Projects
 
-These **6 earlier public projects** demonstrate Geographic Information System (GIS), data analytics, Business Intelligence (BI), safety analysis, and Amazon Web Services (AWS) work. They are listed separately from the 18 proof repositories above.
+These **6 earlier public projects** demonstrate Geographic Information System (GIS), data analytics, Business Intelligence (BI), safety analysis, and Amazon Web Services (AWS) work. They are listed separately from the 22 proof repositories above.
 
 | Earlier public repository | What it demonstrates |
 | --- | --- |
