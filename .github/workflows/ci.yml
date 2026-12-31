@@ -29,5 +29,8 @@ jobs:
       - name: Run pytest suite
         run: pytest -v
 
+      - name: Run Technical Proof Dossier & README invariant gate
+        run: proof-hub verify --check-readme README.md
+
       - name: Verify package import
         run: python -c "import proof_hub; print('proof_hub', proof_hub.__version__)"
