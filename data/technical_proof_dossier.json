@@ -1,0 +1,431 @@
+{
+  "owner": "Jay Lois",
+  "portfolio_url": "https://engrjaylois.lodeeka.com",
+  "platform_url": "https://lodeeka.com/",
+  "sprint_board_url": "https://app.notion.com/p/4476084bf28d817cb4c4d323838fe22a",
+  "version": "2026.12.31",
+  "public_utility_repos": [
+    {
+      "name": "eval-metrics-lite",
+      "url": "https://github.com/lois4801/eval-metrics-lite",
+      "merged_prs": 4,
+      "purpose": "Statistical AI evaluation and ranking math (Cohen's Kappa, Pearson/Spearman, Wilson 95% CI, Precision@K, NDCG@K) applied in Trueline AI and Locentra AI.",
+      "pr_urls": [
+        "https://github.com/lois4801/eval-metrics-lite/pull/1",
+        "https://github.com/lois4801/eval-metrics-lite/pull/2",
+        "https://github.com/lois4801/eval-metrics-lite/pull/3",
+        "https://github.com/lois4801/eval-metrics-lite/pull/4"
+      ]
+    },
+    {
+      "name": "pii-redaction-kit",
+      "url": "https://github.com/lois4801/pii-redaction-kit",
+      "merged_prs": 4,
+      "purpose": "Pre-AI Personally Identifiable Information (PII) masking with Luhn verification and zero-leak compliance auditing applied in Shieldra AI.",
+      "pr_urls": [
+        "https://github.com/lois4801/pii-redaction-kit/pull/1",
+        "https://github.com/lois4801/pii-redaction-kit/pull/2",
+        "https://github.com/lois4801/pii-redaction-kit/pull/3",
+        "https://github.com/lois4801/pii-redaction-kit/pull/4"
+      ]
+    },
+    {
+      "name": "prompt-guard-lite",
+      "url": "https://github.com/lois4801/prompt-guard-lite",
+      "merged_prs": 4,
+      "purpose": "Deterministic prompt-injection, jailbreak, and unsafe-pattern risk scoring applied in Wardline AI and Wayline AI.",
+      "pr_urls": [
+        "https://github.com/lois4801/prompt-guard-lite/pull/1",
+        "https://github.com/lois4801/prompt-guard-lite/pull/2",
+        "https://github.com/lois4801/prompt-guard-lite/pull/3",
+        "https://github.com/lois4801/prompt-guard-lite/pull/4"
+      ]
+    },
+    {
+      "name": "sla-escalation-kit",
+      "url": "https://github.com/lois4801/sla-escalation-kit",
+      "merged_prs": 4,
+      "purpose": "Deterministic Service Level Agreement (SLA) timers, breach prediction, and Human-in-the-Loop (HITL) approval routing applied in SLAGuard and DealerOS.",
+      "pr_urls": [
+        "https://github.com/lois4801/sla-escalation-kit/pull/1",
+        "https://github.com/lois4801/sla-escalation-kit/pull/2",
+        "https://github.com/lois4801/sla-escalation-kit/pull/3",
+        "https://github.com/lois4801/sla-escalation-kit/pull/4"
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "number": 1,
+      "id": "ai-gateway-caching-failover-reflexion",
+      "title": "Multi-Provider AI Gateway, Caching, Failover & Reflexion",
+      "role_tracks": [
+        "AI",
+        "Gen AI",
+        "SWE"
+      ],
+      "jd_requirement": "Production Artificial Intelligence (AI) gateway with multi-provider routing, semantic caching, circuit-breaker failover, strict Bring Your Own Key (BYOK) isolation, and bounded self-critique loops.",
+      "recruiter_summary": "Routes live AI traffic across providers with two-tier exact/semantic caching, automatic circuit-breaker failover, and a live 5-dimension Reflection/Reflexion self-critique loop that measurably improves draft quality.",
+      "live_services": [
+        {
+          "name": "Lodeeka AI Gateway",
+          "base_url": "https://jay-lois-ai-gateway-production.up.railway.app",
+          "endpoints": [
+            "/health",
+            "/api/gateway/complete",
+            "/api/gateway/reflexion",
+            "/api/gateway/reflexion/history",
+            "/api/cache/stats",
+            "/api/router/circuits"
+          ]
+        }
+      ],
+      "verified_metrics": "70/70 pytest passing; L1 exact + L2 semantic cosine cache (0.92 threshold); strict BYOK zero-fallback; bounded 5-dimension Reflexion loop verified live (0.1975 -> 0.9792, +0.7817 gain in 1 iteration).",
+      "public_pr_repos": [
+        "https://github.com/lois4801/ai-engineering-proof-hub"
+      ],
+      "honest_scope_note": "Live Railway deployment runs the in-memory cache backend by default without a paid Redis add-on; Redis persistence activates automatically when REDIS_URL is configured."
+    },
+    {
+      "number": 2,
+      "id": "agentic-orchestration-and-protocols",
+      "title": "Agentic Orchestration & Protocols (Plan-and-Execute, ReAct, MCP, A2A, AG-UI)",
+      "role_tracks": [
+        "AI",
+        "FDE",
+        "Gen AI"
+      ],
+      "jd_requirement": "Stateful multi-step agent orchestration supporting Plan-and-Execute, ReAct tool loops, Model Context Protocol (MCP), Agent-to-Agent (A2A), and Agent-User Interaction (AG-UI) streaming.",
+      "recruiter_summary": "Implements open agent interoperability standards (A2A discovery cards, JSON-RPC agent calls, and AG-UI event streams) alongside stateful graph orchestration and governed tool execution.",
+      "live_services": [
+        {
+          "name": "Wayline AI",
+          "base_url": "https://wayline.lodeeka.com",
+          "endpoints": [
+            "/.well-known/agent.json",
+            "/api/a2a/rpc",
+            "/api/agui/stream"
+          ]
+        },
+        {
+          "name": "Lodeeka Platform",
+          "base_url": "https://lodeeka.com/",
+          "endpoints": [
+            "/"
+          ]
+        }
+      ],
+      "verified_metrics": "1,048/1,048 pytest passing on Wayline AI; 304/304 Vitest passing on stateful graph orchestration; 38.79 ms in-process p95 orchestration latency.",
+      "public_pr_repos": [
+        "https://github.com/lois4801/prompt-guard-lite"
+      ],
+      "honest_scope_note": "Wayline A2A and AG-UI endpoints are publicly verifiable on Railway; the separate operations LangGraph StateGraph suite (304/304 Vitest) is verified in its private repository."
+    },
+    {
+      "number": 3,
+      "id": "hybrid-rag-and-grounded-retrieval",
+      "title": "Hybrid Retrieval-Augmented Generation (RAG) & Grounded Retrieval",
+      "role_tracks": [
+        "AI",
+        "ML",
+        "Gen AI"
+      ],
+      "jd_requirement": "Hybrid lexical + dense/vector retrieval with Reciprocal Rank Fusion (RRF), bilingual scoring thresholds, inline source citations, and deterministic fallbacks.",
+      "recruiter_summary": "Combines BM25 keyword precision with cosine similarity and Reciprocal Rank Fusion so answers stay grounded in verified documents across both English and French queries.",
+      "live_services": [
+        {
+          "name": "Wayline AI Hybrid Retrieval",
+          "base_url": "https://wayline.lodeeka.com",
+          "endpoints": [
+            "/"
+          ]
+        },
+        {
+          "name": "DealerOS DealershipRagEngine",
+          "base_url": "https://jay-lois-dealeros-production.up.railway.app/overview",
+          "endpoints": [
+            "/overview",
+            "/health"
+          ]
+        }
+      ],
+      "verified_metrics": "BM25 + TF-IDF cosine + RRF with bilingual EN/FR thresholds in Wayline; Cosine + BM25 DealershipRagEngine in DealerOS; 50-scenario golden grounding evaluation suite.",
+      "public_pr_repos": [
+        "https://github.com/lois4801/eval-metrics-lite"
+      ],
+      "honest_scope_note": "Live retrieval engines run over curated domain knowledge packs with deterministic grounded fallback modes so reviewers can verify citations without external API keys."
+    },
+    {
+      "number": 4,
+      "id": "statistical-evals-calibration-drift-observability",
+      "title": "Statistical Evaluations, Human-Baseline Calibration, Drift & Observability",
+      "role_tracks": [
+        "AI",
+        "ML",
+        "SWE"
+      ],
+      "jd_requirement": "Rigorous statistical AI evaluation pipelines with confidence intervals, human-vs-judge calibration, distribution drift detection, dataset contamination checks, and OpenTelemetry tracing.",
+      "recruiter_summary": "Replaces subjective spot checks with auditable statistical release gates—measuring human-judge agreement, score correlation, distribution drift, and end-to-end distributed traces.",
+      "live_services": [
+        {
+          "name": "Trueline AI",
+          "base_url": "https://trueline.lodeeka.com",
+          "endpoints": [
+            "/api/evals/statistical",
+            "/api/evals/drift",
+            "/api/evals/contamination",
+            "/api/evals/human-baseline/summary",
+            "/api/otel/traces"
+          ]
+        }
+      ],
+      "verified_metrics": "297/297 pytest passing (Trueline) + 14/14 pytest (eval-metrics-lite); Wilson/bootstrap 95% CIs, pass@k, flakiness, PSI/KS/KL/Wasserstein drift, SPDX/contamination checks, Cohen's Kappa 0.7954, Pearson 0.966, Spearman 0.9585, OpenTelemetry traces, deepeval 4.3.7 / ragas 0.4.4 payload compatibility.",
+      "public_pr_repos": [
+        "https://github.com/lois4801/eval-metrics-lite"
+      ],
+      "honest_scope_note": "Live endpoints execute deterministic statistical math without paid LLM judge calls; deepeval 4.3.7 and ragas 0.4.4 payload compatibility is verified in a local Python virtual environment."
+    },
+    {
+      "number": 5,
+      "id": "privacy-pii-redaction-guardrails-ocr",
+      "title": "Privacy, Pre-AI Personally Identifiable Information (PII) Redaction, Prompt Guardrails & Native Document OCR",
+      "role_tracks": [
+        "AI",
+        "FDE",
+        "SWE"
+      ],
+      "jd_requirement": "Pre-AI PII masking, prompt-injection defense, native document Optical Character Recognition (OCR), and human-review queues for regulated industries.",
+      "recruiter_summary": "Extracts text from uploaded PDFs and images with native Tesseract OCR, strips sensitive PII before any AI call, and scores prompt-injection risk in real time.",
+      "live_services": [
+        {
+          "name": "Shieldra AI",
+          "base_url": "https://shieldra.lodeeka.com",
+          "endpoints": [
+            "/api/intake/document-ocr"
+          ]
+        },
+        {
+          "name": "Wardline AI",
+          "base_url": "https://wardline.lodeeka.com",
+          "endpoints": [
+            "/"
+          ]
+        }
+      ],
+      "verified_metrics": "359/359 pytest (Shieldra) + 52/52 pytest (Wardline) + 15/15 pytest (pii-redaction-kit); native tesseract 5.5.0 OCR + pypdf multi-page extraction with mandatory pre-AI PII redaction and PIPEDA-aligned technical controls.",
+      "public_pr_repos": [
+        "https://github.com/lois4801/pii-redaction-kit",
+        "https://github.com/lois4801/prompt-guard-lite"
+      ],
+      "honest_scope_note": "Implements Personal Information Protection and Electronic Documents Act (PIPEDA)-aligned technical controls in software; no formal third-party compliance certification is claimed."
+    },
+    {
+      "number": 6,
+      "id": "classical-ml-recommenders-graphrag-text-to-sql-dbt",
+      "title": "Classical Machine Learning (ML), Recommender Systems, GraphRAG & Guarded Text-to-SQL / dbt",
+      "role_tracks": [
+        "ML",
+        "AI"
+      ],
+      "jd_requirement": "End-to-end tabular ML (gradient boosting, regression, anomaly detection), hybrid recommenders, knowledge-graph querying, read-only guarded Text-to-SQL, and analytics engineering with dbt.",
+      "recruiter_summary": "Ships classical ML models, hybrid TF-IDF/SVD recommendations, graph relationship queries, and SQL-injection-guarded analytics alongside a tested dbt-duckdb transformation pipeline.",
+      "live_services": [
+        {
+          "name": "Locentra AI",
+          "base_url": "https://locentra.lodeeka.com",
+          "endpoints": [
+            "/api/ml/rank-leads",
+            "/api/ml/forecast",
+            "/api/ml/anomalies",
+            "/api/ml/recommend",
+            "/api/graphrag/query",
+            "/api/graphrag/cypher",
+            "/api/analytics/text-to-sql"
+          ]
+        }
+      ],
+      "verified_metrics": "147/147 pytest passing; XGBoost ROC-AUC 0.7523; Ridge MAE 8.534 / RMSE 9.784; IsolationForest anomalies; TF-IDF+SVD recommender (Precision@3 0.3423, NDCG@3 0.7077); guarded read-only SQLite Text-to-SQL (DROP/DELETE blocked HTTP 400); dbt-duckdb 12/12 build (3 models, 9 tests).",
+      "public_pr_repos": [
+        "https://github.com/lois4801/eval-metrics-lite"
+      ],
+      "honest_scope_note": "Models and dbt transformations are trained and tested on synthetic demonstration datasets; GraphRAG executes in-memory with Cypher query export rather than a hosted Neo4j cluster."
+    },
+    {
+      "number": 7,
+      "id": "pytorch-lora-finetuning-and-distillation",
+      "title": "PyTorch / Low-Rank Adaptation (LoRA) Fine-Tuning & Knowledge Distillation",
+      "role_tracks": [
+        "ML",
+        "Gen AI"
+      ],
+      "jd_requirement": "Parameter-efficient fine-tuning with PyTorch LoRA adapters, frozen base weights, teacher-student Kullback-Leibler (KL) distillation, and checkpoint merge parity.",
+      "recruiter_summary": "Implements Low-Rank Adaptation (LoRA) linear layers from scratch in PyTorch with frozen base weights (~8% rank-8 trainable parameters), KL knowledge distillation, and verified checkpoint save/load merge parity.",
+      "live_services": [
+        {
+          "name": "Jay Lois Portfolio Hub (ML Role Track)",
+          "base_url": "https://engrjaylois.lodeeka.com",
+          "endpoints": [
+            "/"
+          ]
+        }
+      ],
+      "verified_metrics": "23/23 pytest passing on CPU PyTorch (lodeeka-lora-trainer); ~8% rank-8 trainable parameters; validation loss improved 4.31 -> 3.19; exact adapter merge parity verified.",
+      "public_pr_repos": [
+        "https://github.com/lois4801/ai-engineering-proof-hub"
+      ],
+      "honest_scope_note": "Verified locally on CPU PyTorch in lodeeka-lora-trainer rather than on a hosted GPU cluster, demonstrating full mathematical and checkpoint mechanics without paid GPU spend."
+    },
+    {
+      "number": 8,
+      "id": "typescript-fullstack-sla-hitl-workflow-builder",
+      "title": "TypeScript Full-Stack, Service Level Agreement (SLA) Escalation, Human-in-the-Loop (HITL) Queue & Visual Workflow Builder",
+      "role_tracks": [
+        "SWE",
+        "AI",
+        "FDE"
+      ],
+      "jd_requirement": "Modern TypeScript full-stack engineering with real-time WebSocket updates, priority SLA escalation timers, immutable audit trails, HITL approvals, and DAG-validated visual workflows.",
+      "recruiter_summary": "Delivers a real-time Bun/Elysia/React operations console with P1/P2/P3 SLA countdowns, human approval queues, immutable SQLite audit logs, and a cycle-safe drag-and-drop workflow builder.",
+      "live_services": [
+        {
+          "name": "SLAGuard",
+          "base_url": "https://jay-lois-slaguard-production.up.railway.app/overview",
+          "endpoints": [
+            "/api/sla/summary",
+            "/api/approvals",
+            "/api/workflows",
+            "WS /ws/sla"
+          ]
+        }
+      ],
+      "verified_metrics": "123/123 bun test passing (346 assertions); Bun + Elysia + React + Tailwind/Radix/shadcn; P1/P2/P3 SLA timers; immutable SQLite audit log; Kahn cycle-validated locked-by-default workflow builder.",
+      "public_pr_repos": [
+        "https://github.com/lois4801/sla-escalation-kit"
+      ],
+      "honest_scope_note": "Live Railway service uses SQLite persistence with real-time WebSocket broadcasts; the generic SLA timer and approval state machine is open-sourced in sla-escalation-kit."
+    },
+    {
+      "number": 9,
+      "id": "csharp-dotnet8-enterprise-modernization",
+      "title": "C# / .NET 8 Enterprise Modernization & Multi-Provider Abstractions",
+      "role_tracks": [
+        "SWE",
+        "AI"
+      ],
+      "jd_requirement": "Enterprise C# / .NET 8 backend engineering with clean dependency-injected multi-provider AI interfaces, legacy system modernization, and cross-service escalation.",
+      "recruiter_summary": "Modernizes legacy Dealership Management System (DMS) workflows on .NET 8 using a clean IAiProvider abstraction that escalates P1 safety recalls directly into SLAGuard.",
+      "live_services": [
+        {
+          "name": "DealerOS",
+          "base_url": "https://jay-lois-dealeros-production.up.railway.app/overview",
+          "endpoints": [
+            "/overview",
+            "/health"
+          ]
+        }
+      ],
+      "verified_metrics": "93/93 xUnit tests passing on .NET 8.0.34; IAiProvider multi-provider adapter architecture; live cross-service P1 recall escalation to SLAGuard.",
+      "public_pr_repos": [
+        "https://github.com/lois4801/sla-escalation-kit"
+      ],
+      "honest_scope_note": "Supports pluggable cloud enterprise language model adapters alongside a deterministic grounded-local adapter so live evaluators can test workflows without supplying third-party keys."
+    },
+    {
+      "number": 10,
+      "id": "enterprise-identity-telephony-event-bus",
+      "title": "Enterprise Identity, Telephony & Event-Driven Integrations",
+      "role_tracks": [
+        "FDE",
+        "SWE"
+      ],
+      "jd_requirement": "Enterprise Single Sign-On (SSO) protocols (SAML 2.0, OIDC, OAuth 2.0 OBO), pluggable voice/telephony adapters, feedback ingestion, and event-bus Dead-Letter Queue (DLQ) patterns.",
+      "recruiter_summary": "Implements enterprise identity protocol endpoints, pluggable telephony adapters, live quality-feedback ingestion, and resilient Kafka/NATS event-bus adapters with Dead-Letter Queue handling.",
+      "live_services": [
+        {
+          "name": "Wayline AI Enterprise Protocol Layer",
+          "base_url": "https://wayline.lodeeka.com",
+          "endpoints": [
+            "/api/feedback/quality"
+          ]
+        },
+        {
+          "name": "Lodeeka AI Gateway Event Bus",
+          "base_url": "https://jay-lois-ai-gateway-production.up.railway.app",
+          "endpoints": [
+            "/health"
+          ]
+        }
+      ],
+      "verified_metrics": "Live SAML 2.0 / OIDC / OAuth 2.0 OBO protocol endpoints + live POST /api/feedback/quality + Kafka/NATS event-bus & DLQ adapters verified inside the 70/70 Gateway pytest suite.",
+      "public_pr_repos": [
+        "https://github.com/lois4801/ai-engineering-proof-hub"
+      ],
+      "honest_scope_note": "Identity endpoints are self-issued protocol implementations (no live paid Okta or Entra tenant); telephony and Kafka/NATS adapters operate in local fallback mode unless external credentials are provided."
+    },
+    {
+      "number": 11,
+      "id": "production-load-concurrency-benchmarks",
+      "title": "Production Load, Concurrency & Reliability Benchmarks",
+      "role_tracks": [
+        "SWE",
+        "AI",
+        "FDE"
+      ],
+      "jd_requirement": "Empirical load testing, tail-latency measurement (p50/p95/p99), sustained throughput benchmarking, and zero-error reliability under concurrent traffic.",
+      "recruiter_summary": "Proves real production resilience with repeatable k6 and Locust load benchmarks executed directly against live Railway deployments with 0.00% error rates.",
+      "live_services": [
+        {
+          "name": "Wayline AI & AI Gateway Live Production Targets",
+          "base_url": "https://jay-lois-ai-gateway-production.up.railway.app",
+          "endpoints": [
+            "/health"
+          ]
+        }
+      ],
+      "verified_metrics": "k6: 6,964 requests, 125.05 RPS, p50 106.61 ms, p95 155.29 ms, p99 288.62 ms, 0.00% errors; Locust: 883 requests, 44.15 RPS, p95 150 ms, 0.00% errors.",
+      "public_pr_repos": [
+        "https://github.com/lois4801/ai-engineering-proof-hub"
+      ],
+      "honest_scope_note": "Benchmarks were executed against live single-region Railway production deployments under standard container resource limits."
+    },
+    {
+      "number": 12,
+      "id": "engineering-craft-agile-scrum-logical-prs",
+      "title": "Clean Engineering Craft, Agile & Scrum Delivery, and Logical Pull Request (PR) Breakdowns",
+      "role_tracks": [
+        "SWE",
+        "AI",
+        "ML",
+        "FDE",
+        "Gen AI"
+      ],
+      "jd_requirement": "Disciplined Agile & Scrum delivery (Sprint Goals, Acceptance Criteria, Reviews, Retrospectives) paired with small, logically scoped Pull Requests and green Continuous Integration (CI).",
+      "recruiter_summary": "Demonstrates inspectable engineering craft through 5 public GitHub repositories shipped via 20+ small, logically scoped Pull Requests, green GitHub Actions CI, and a live Agile & Scrum Release Log.",
+      "live_services": [
+        {
+          "name": "Jay Lois Portfolio Hub — Agile Delivery & Release Log",
+          "base_url": "https://engrjaylois.lodeeka.com/#agile-delivery",
+          "endpoints": [
+            "/#agile-delivery"
+          ]
+        },
+        {
+          "name": "Public Notion Sprint Board",
+          "base_url": "https://app.notion.com/p/4476084bf28d817cb4c4d323838fe22a",
+          "endpoints": [
+            "/"
+          ]
+        }
+      ],
+      "verified_metrics": "4 public utility repos (16 merged PRs) + flagship hub (4 merged PRs) with green GitHub Actions CI on Python 3.11 & 3.12; 36/36 Portfolio Hub tests; 2,200+ automated tests across live services.",
+      "public_pr_repos": [
+        "https://github.com/lois4801/eval-metrics-lite",
+        "https://github.com/lois4801/pii-redaction-kit",
+        "https://github.com/lois4801/prompt-guard-lite",
+        "https://github.com/lois4801/sla-escalation-kit",
+        "https://github.com/lois4801/ai-engineering-proof-hub"
+      ],
+      "honest_scope_note": "Core commercial Lodeeka applications remain private intellectual property; generic utility packages and this Technical Proof Dossier are public so hiring teams can inspect real PR breakdowns, tests, and CI checks."
+    }
+  ]
+}
