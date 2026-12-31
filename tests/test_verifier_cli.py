@@ -82,3 +82,24 @@ def test_cli_matrix_and_summary(capsys: pytest.CaptureFixture[str]) -> None:
     assert main(["summary"]) == 0
     summary_out = capsys.readouterr().out
     assert "Domains: 12" in summary_out
+
+
+def test_repository_readme_passes_invariants_and_embeds_all_gifs() -> None:
+    repo_root = Path(__file__).resolve().parents[1]
+    readme_path = repo_root / "README.md"
+    text = readme_path.read_text(encoding="utf-8")
+    assert verify_text_invariants(text, "README.md") == []
+    for gif in (
+        "assets/lodeeka-ecosystem-flow.gif",
+        "assets/agile-scrum-pr-workflow.gif",
+        "assets/recruiter-proof-decision-tree.gif",
+    ):
+        assert gif in text
+        assert (repo_root / gif).is_file()
+    for repo in (
+        "eval-metrics-lite",
+        "pii-redaction-kit",
+        "prompt-guard-lite",
+        "sla-escalation-kit",
+    ):
+        assert repo in text
