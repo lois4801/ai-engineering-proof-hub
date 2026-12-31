@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/lois4801/ai-engineering-proof-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/lois4801/ai-engineering-proof-hub/actions/workflows/ci.yml)
 ![Domains](https://img.shields.io/badge/verified%20domains-12%2F12-34D399)
-![Public PRs](https://img.shields.io/badge/merged%20public%20PRs-65-38BDF8)
+![Public PRs](https://img.shields.io/badge/merged%20public%20PRs-78-38BDF8)
 ![Python](https://img.shields.io/badge/python-3.10%2B-818CF8)
 ![Dependencies](https://img.shields.io/badge/runtime%20dependencies-0-2DD4BF)
 ![License](https://img.shields.io/badge/license-MIT-FBBF24)
@@ -20,7 +20,7 @@ Hiring teams reviewing senior AI, ML, and Full-Stack engineers face a common pro
 This **Technical Proof Dossier** solves that cleanly without exposing any private commercial source code:
 
 1. **Clickable Live Systems**: Direct links to deployed production microservices and verification endpoints across the **Lodeeka** enterprise AI suite.
-2. **Real Merged Pull Requests (PRs)**: Four standalone open-source helper packages plus this flagship repository — **20 small, logically scoped Pull Requests** with green GitHub Actions Continuous Integration (CI) checks across Python 3.11 and 3.12.
+2. **Real Merged Pull Requests (PRs)**: This flagship repository and 17 open-source project repositories — **78 small, logically scoped Pull Requests** with green GitHub Actions Continuous Integration (CI) checks across Python 3.11 and 3.12.
 3. **Empirical Benchmarks & Honest Scope Notes**: Every metric lists its exact automated test count, live benchmark result, and transparent scope boundary (for example, synthetic demonstration datasets, local Central Processing Unit (CPU) PyTorch training, self-issued Single Sign-On (SSO) protocol endpoints, and in-memory cache defaults).
 
 ---
@@ -82,9 +82,9 @@ Each standalone package below extracts a generic, zero-private-IP building block
 ---
 
 
-## 4A. Complete 15-Repo Master Index
+## 4A. Complete 18-Repo Master Index
 
-This index lists all **15 public proof repositories** under lois4801, with live links and locally re-verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository after the final five were published.
+This index lists all **18 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
 
 | # | Public repository | What a reviewer can study | Live mapping | Verified tests | GitHub Actions CI on main |
 | --- | --- | --- | --- | --- | --- |
@@ -103,8 +103,26 @@ This index lists all **15 public proof repositories** under lois4801, with live 
 | 13 | [**sql-dbt-data-quality-kit**](https://github.com/lois4801/sql-dbt-data-quality-kit) | SQL extract-load-transform runner, six data-quality gates, and dbt staging and mart schema tests | Locentra AI | 12/12 pytest | Passing |
 | 14 | [**realtime-voice-geospatial-kit**](https://github.com/lois4801/realtime-voice-geospatial-kit) | WebSocket session memory, bilingual English/French disambiguation, and Haversine nearest-branch routing | Wayline AI | 10/10 pytest | Passing |
 | 15 | [**multitenant-rls-finops-k8s-kit**](https://github.com/lois4801/multitenant-rls-finops-k8s-kit) | PostgreSQL row-level security checks, FinOps budget kill-switch, dead-letter handling, and Kubernetes/Helm manifests | Lodeeka Platform | 10/10 pytest | Passing |
+| 16 | [**safety-kpi-compliance-bi**](https://github.com/lois4801/safety-kpi-compliance-bi) | Synthetic safety Key Performance Indicators (KPIs): Total Recordable Incident Rate (TRIR), Days Away, Restricted or Transferred (DART), contractor compliance, leadership rollups, and Power BI Data Analysis Expressions (DAX) | Standalone synthetic project | 18/18 pytest | Passing |
+| 17 | [**data-quality-profiling-ml**](https://github.com/lois4801/data-quality-profiling-ml) | Automated data profiling, Data Quality (DQ) rules, and synthetic wine quality classification with NumPy, SciPy, Matplotlib, and scikit-learn | Standalone synthetic project | 14/14 pytest | Passing |
+| 18 | [**executive-bi-financial-analytics**](https://github.com/lois4801/executive-bi-financial-analytics) | Synthetic executive and mortgage analytics: Loan-to-Value (LTV) by income, process bottlenecks, and Tableau, Power BI, and Looker Studio schemas | Standalone synthetic project | 14/14 pytest | Passing |
 
 The commercial Lodeeka applications stay private. These public repositories contain the generic utility layer only, with no private Lodeeka source code, credentials, or customer data.
+
+---
+
+## 4B. Earlier Analytics, GIS, Business Intelligence, and AWS Projects
+
+These **6 earlier public projects** demonstrate Geographic Information System (GIS), data analytics, Business Intelligence (BI), safety analysis, and Amazon Web Services (AWS) work. They are listed separately from the 18 proof repositories above.
+
+| Earlier public repository | What it demonstrates |
+| --- | --- |
+| [**Geospatial.Data-Projects_and_Journey**](https://github.com/lois4801/Geospatial.Data-Projects_and_Journey) | Geographic Information System (GIS) projects: watershed delineation, Nova Scotia temperature interpolation, ArcPy geoprocessing, and fire hydrant inspection |
+| [**HR_Analysis--SQLtoPOWERBI**](https://github.com/lois4801/HR_Analysis--SQLtoPOWERBI) | Human Resources (HR) analysis: 22,215 records cleaned in MySQL and visualized across three Power BI dashboards |
+| [**Altor.Pizza-ER.Modeling.and.Schema-to-GoogleLookerStudio**](https://github.com/lois4801/Altor.Pizza-ER.Modeling.and.Schema-to-GoogleLookerStudio) | Pizzeria business analysis: Entity-Relationship (ER) modeling, a MySQL schema, and a Google Looker Studio pipeline |
+| [**Bike.Store.Performance.Analysis--Excel.PowerQuery-To-ExcelVisualization**](https://github.com/lois4801/Bike.Store.Performance.Analysis--Excel.PowerQuery-To-ExcelVisualization) | Bike store performance analysis: 1,026 records processed with Excel and Power Query, plus a Pivot dashboard |
+| [**AWS.Cloud.Projects**](https://github.com/lois4801/AWS.Cloud.Projects) | Amazon Web Services (AWS) cloud projects |
+| [**SIF_Project-Safety-AI**](https://github.com/lois4801/SIF_Project-Safety-AI) | Serious Injury and Fatality (SIF) safety project analyzing hazard and risk factors for prevention |
 
 ---
 
@@ -117,7 +135,7 @@ The commercial Lodeeka applications stay private. These public repositories cont
 
 ## 6. Pull Request (PR) Breakdown of This Repository
 
-This flagship hub was itself built and merged through 4 small, single-responsibility Pull Requests:
+This flagship hub was built and expanded through small, single-responsibility Pull Requests:
 
 | Pull Request | Scope | Key Files |
 | --- | --- | --- |
