@@ -82,9 +82,9 @@ Each standalone package below extracts a generic, zero-private-IP building block
 ---
 
 
-## 4A. Complete 22-Repo Master Index
+## 4A. Complete 24-Repo Master Index
 
-This index lists all **22 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
+This index lists all **24 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
 
 | # | Public repository | What a reviewer can study | Live mapping | Verified tests | GitHub Actions CI on main |
 | --- | --- | --- | --- | --- | --- |
@@ -110,6 +110,8 @@ This index lists all **22 public proof repositories** under lois4801, with live 
 | 20 | [**onnx-model-serving-quantization**](https://github.com/lois4801/onnx-model-serving-quantization) | Model serving and inference optimization: Open Neural Network Exchange (ONNX)-style export, FP32 vs. FP16 vs. INT8 Post-Training Quantization (PTQ) comparison, dynamic micro-batching, and throughput vs. p50/p95/p99 latency benchmarks | Standalone synthetic project | 16/16 pytest | Passing |
 | 21 | [**mlops-feature-registry-ab-experimentation**](https://github.com/lois4801/mlops-feature-registry-ab-experimentation) | Machine Learning Operations (MLOps) lifecycle: point-in-time Feature Store, Model Registry with lineage and rollback, Population Stability Index (PSI) drift and shadow evaluation, and A/B statistics including Sample Ratio Mismatch (SRM) and Controlled-experiment Using Pre-Experiment Data (CUPED) | Standalone synthetic project | 16/16 pytest | Passing |
 | 22 | [**fde-enterprise-cdc-webhook-sync**](https://github.com/lois4801/fde-enterprise-cdc-webhook-sync) | Forward Deployed Engineering (FDE) webhook and Change-Data-Capture (CDC) integration: HMAC-SHA256 verification, idempotency, Dead-Letter Queue (DLQ) replay, schema-drift adapters, Customer Relationship Management (CRM) / Enterprise Resource Planning (ERP) reconciliation, Architecture Decision Records (ADRs), and a zero-downtime cutover runbook | Standalone synthetic project | 16/16 pytest | Passing |
+| 23 | [**ai-governance-nist-uae-arabic**](https://github.com/lois4801/ai-governance-nist-uae-arabic) | Artificial Intelligence (AI) governance: automated Model Cards and Data Sheets, NIST AI Risk Management Framework (RMF) coverage, European Union (EU) AI Act risk tiers, Canadian Personal Information Protection and Electronic Documents Act (PIPEDA) and United Arab Emirates (UAE) Personal Data Protection Law (PDPL) data residency checks, and bilingual Arabic + English Personal Information (PII) redaction and grounding | Standalone synthetic project | 23/23 pytest | Passing |
+| 24 | [**multicloud-ai-terraform-iac**](https://github.com/lois4801/multicloud-ai-terraform-iac) | Multi-cloud Infrastructure-as-Code (IaC): Terraform modules for Amazon Web Services (AWS) ECS Fargate, Microsoft Azure UAE North Container Apps, and Google Cloud Platform (GCP) Cloud Run, plus a Python policy and Financial Operations (FinOps) validator | Standalone synthetic project | 19/19 pytest | Passing |
 
 The commercial Lodeeka applications stay private. These public repositories contain the generic utility layer only, with no private Lodeeka source code, credentials, or customer data.
 
@@ -117,7 +119,7 @@ The commercial Lodeeka applications stay private. These public repositories cont
 
 ## 4B. Earlier Analytics, GIS, Business Intelligence, and AWS Projects
 
-These **6 earlier public projects** demonstrate Geographic Information System (GIS), data analytics, Business Intelligence (BI), safety analysis, and Amazon Web Services (AWS) work. They are listed separately from the 22 proof repositories above.
+These **6 earlier public projects** demonstrate Geographic Information System (GIS), data analytics, Business Intelligence (BI), safety analysis, and Amazon Web Services (AWS) work. They are listed separately from the 24 proof repositories above.
 
 | Earlier public repository | What it demonstrates |
 | --- | --- |
@@ -127,6 +129,55 @@ These **6 earlier public projects** demonstrate Geographic Information System (G
 | [**Bike.Store.Performance.Analysis--Excel.PowerQuery-To-ExcelVisualization**](https://github.com/lois4801/Bike.Store.Performance.Analysis--Excel.PowerQuery-To-ExcelVisualization) | Bike store performance analysis: 1,026 records processed with Excel and Power Query, plus a Pivot dashboard |
 | [**AWS.Cloud.Projects**](https://github.com/lois4801/AWS.Cloud.Projects) | Amazon Web Services (AWS) cloud projects |
 | [**SIF_Project-Safety-AI**](https://github.com/lois4801/SIF_Project-Safety-AI) | Serious Injury and Fatality (SIF) safety project analyzing hazard and risk factors for prevention |
+
+---
+
+## 4C. Architecture Trade-Offs & Production Failure Modes
+
+Senior reviewers often ask why a design was chosen, what broke after release, and how it was fixed. This section summarizes the main trade-offs behind the public proof repositories and the deterministic fixes used for common production failure modes.
+
+### Retrieval-Augmented Generation (RAG) vs. Fine-Tuning vs. Prompting
+
+| Approach | Best when | Main trade-off | Cost and maintenance |
+| --- | --- | --- | --- |
+| Prompting (instructions and few-shot examples) | The task is well defined and the needed facts already fit in the prompt | Fastest to ship, but limited by context size and can drift on edge cases | Lowest upfront cost; prompt versions must be tracked and evaluated |
+| Retrieval-Augmented Generation (RAG) | Answers must cite current, private, or frequently changing documents | Adds retrieval latency and depends on chunking, indexing, and ranking quality | Moderate cost; re-indexing is cheaper than retraining when knowledge changes |
+| Fine-tuning, including Low-Rank Adaptation (LoRA) | The model must learn a stable style, format, or domain vocabulary | Improves consistency, but new facts still require retraining and evaluation | Highest upfront cost; needs dataset lineage, evaluation gates, and rollback |
+
+**Decision rule used across these repositories:** start with prompting plus a golden evaluation set, add RAG when answers must be grounded in changing documents, and fine-tune only when prompting and retrieval cannot reach the required format or quality. Hybrid designs are common: RAG supplies facts, and a small adapter enforces output format.
+
+### Semantic Caching Trade-Offs
+
+| Benefit | Risk | Mitigation |
+| --- | --- | --- |
+| Lower latency and model spend for repeated or paraphrased questions | A loose similarity threshold can return a cached answer for a different question | Set the similarity threshold from an evaluation set, and include tenant, language, and prompt version in the cache key |
+| Absorbs traffic spikes | Stale answers after a document or policy update | Version the cache namespace and invalidate it when source documents or prompts change |
+| Protects downstream model providers | Cached Personal Information (PII) could leak across users | Redact PII before caching and scope cache entries per tenant |
+
+### Real-Time Voice: Latency vs. Accuracy
+
+| Choice | Latency effect | Accuracy effect |
+| --- | --- | --- |
+| Smaller streaming speech model | Faster first audio response | More errors on accents, numbers, and names |
+| Larger speech model | Higher transcription delay | Better accuracy on difficult audio |
+| Early turn-taking (short silence threshold) | Feels more responsive | Can cut off customers who pause mid-sentence |
+| Longer end-of-turn detection | Slightly slower replies | Fewer interruptions and better intent capture |
+
+**Balance used:** stream partial transcripts, confirm critical values such as dates, phone numbers, and booking references, and measure time-to-first-token (TTFT) and p95 latency alongside task success so speed never hides accuracy loss.
+
+### Production Failure Modes and Deterministic Fixes
+
+| Failure mode | What happened | Deterministic fix |
+| --- | --- | --- |
+| Ungrounded answer | The model stated a number or policy that was not in the approved sources | Check each answer sentence against source text and reject unsupported numbers before responding |
+| Prompt injection through retrieved text | A document contained instructions that tried to override system rules | Treat retrieved content as untrusted data, sanitize it, and apply guardrail checks before and after generation |
+| Personal information in prompts or logs | Customer identifiers reached model calls or logs | Redact PII before any model call, including Arabic-Indic digits, and store only masked audit records |
+| Provider timeout or outage | One model provider slowed down or failed | Use timeouts, retries with backoff, circuit breakers, and failover to a secondary provider or grounded fallback |
+| Schema drift in structured output | The model returned JSON missing required fields | Validate against a schema and run a bounded deterministic repair loop before failing closed |
+| Silent quality regression after a model change | A new model version reduced evaluation pass rates | Gate releases on evaluation thresholds, run shadow or canary evaluation, and keep one-click rollback to the previous version |
+| Data drift | Live inputs moved away from the training distribution | Monitor Population Stability Index (PSI) drift and trigger review or retraining when thresholds are crossed |
+| Broken README images | An unescaped ampersand made Scalable Vector Graphics (SVG) banners invalid XML | Escape every ampersand as an XML entity and validate every SVG with a strict XML parser in Continuous Integration (CI) |
+| Cost overrun | Traffic growth or always-on infrastructure exceeded the monthly budget | Enforce budget alerts, cost ceilings, and tagging in Infrastructure-as-Code (IaC) policy checks |
 
 ---
 
