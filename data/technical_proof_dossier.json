@@ -3,7 +3,7 @@
   "portfolio_url": "https://engrjaylois.lodeeka.com",
   "platform_url": "https://lodeeka.com/",
   "sprint_board_url": "https://app.notion.com/p/4476084bf28d817cb4c4d323838fe22a",
-  "version": "2026.12.31",
+  "version": "2027.01.01",
   "public_utility_repos": [
     {
       "name": "eval-metrics-lite",
@@ -181,7 +181,8 @@
       ],
       "verified_metrics": "297/297 pytest passing (Trueline) + 14/14 pytest (eval-metrics-lite); Wilson/bootstrap 95% CIs, pass@k, flakiness, PSI/KS/KL/Wasserstein drift, SPDX/contamination checks, Cohen's Kappa 0.7954, Pearson 0.966, Spearman 0.9585, OpenTelemetry traces, deepeval 4.3.7 / ragas 0.4.4 payload compatibility.",
       "public_pr_repos": [
-        "https://github.com/lois4801/eval-metrics-lite"
+        "https://github.com/lois4801/eval-metrics-lite",
+        "https://github.com/lois4801/ai-observability-otel-langfuse-k8s"
       ],
       "honest_scope_note": "Live endpoints execute deterministic statistical math without paid LLM judge calls; deepeval 4.3.7 and ragas 0.4.4 payload compatibility is verified in a local Python virtual environment."
     },
@@ -246,7 +247,8 @@
       ],
       "verified_metrics": "147/147 pytest passing; XGBoost ROC-AUC 0.7523; Ridge MAE 8.534 / RMSE 9.784; IsolationForest anomalies; TF-IDF+SVD recommender (Precision@3 0.3423, NDCG@3 0.7077); guarded read-only SQLite Text-to-SQL (DROP/DELETE blocked HTTP 400); dbt-duckdb 12/12 build (3 models, 9 tests).",
       "public_pr_repos": [
-        "https://github.com/lois4801/eval-metrics-lite"
+        "https://github.com/lois4801/eval-metrics-lite",
+        "https://github.com/lois4801/classical-ml-ranking-forecasting-anomaly"
       ],
       "honest_scope_note": "Models and dbt transformations are trained and tested on synthetic demonstration datasets; GraphRAG executes in-memory with Cypher query export rather than a hosted Neo4j cluster."
     },
@@ -271,7 +273,8 @@
       ],
       "verified_metrics": "23/23 pytest passing on CPU PyTorch (lodeeka-lora-trainer); ~8% rank-8 trainable parameters; validation loss improved 4.31 -> 3.19; exact adapter merge parity verified.",
       "public_pr_repos": [
-        "https://github.com/lois4801/ai-engineering-proof-hub"
+        "https://github.com/lois4801/ai-engineering-proof-hub",
+        "https://github.com/lois4801/pytorch-lora-llm-finetuning-lab"
       ],
       "honest_scope_note": "Verified locally on CPU PyTorch in lodeeka-lora-trainer rather than on a hosted GPU cluster, demonstrating full mathematical and checkpoint mechanics without paid GPU spend."
     },
