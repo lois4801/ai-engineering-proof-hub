@@ -82,9 +82,9 @@ Each standalone package below extracts a generic, zero-private-IP building block
 ---
 
 
-## 4A. Complete 24-Repo Master Index
+## 4A. Complete 30-Repo Master Index
 
-This index lists all **24 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
+This index lists all **30 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
 
 | # | Public repository | What a reviewer can study | Live mapping | Verified tests | GitHub Actions CI on main |
 | --- | --- | --- | --- | --- | --- |
@@ -112,6 +112,12 @@ This index lists all **24 public proof repositories** under lois4801, with live 
 | 22 | [**fde-enterprise-cdc-webhook-sync**](https://github.com/lois4801/fde-enterprise-cdc-webhook-sync) | Forward Deployed Engineering (FDE) webhook and Change-Data-Capture (CDC) integration: HMAC-SHA256 verification, idempotency, Dead-Letter Queue (DLQ) replay, schema-drift adapters, Customer Relationship Management (CRM) / Enterprise Resource Planning (ERP) reconciliation, Architecture Decision Records (ADRs), and a zero-downtime cutover runbook | Standalone synthetic project | 16/16 pytest | Passing |
 | 23 | [**ai-governance-nist-uae-arabic**](https://github.com/lois4801/ai-governance-nist-uae-arabic) | Artificial Intelligence (AI) governance: automated Model Cards and Data Sheets, NIST AI Risk Management Framework (RMF) coverage, European Union (EU) AI Act risk tiers, Canadian Personal Information Protection and Electronic Documents Act (PIPEDA) and United Arab Emirates (UAE) Personal Data Protection Law (PDPL) data residency checks, and bilingual Arabic + English Personal Information (PII) redaction and grounding | Standalone synthetic project | 23/23 pytest | Passing |
 | 24 | [**multicloud-ai-terraform-iac**](https://github.com/lois4801/multicloud-ai-terraform-iac) | Multi-cloud Infrastructure-as-Code (IaC): Terraform modules for Amazon Web Services (AWS) ECS Fargate, Microsoft Azure UAE North Container Apps, and Google Cloud Platform (GCP) Cloud Run, plus a Python policy and Financial Operations (FinOps) validator | Standalone synthetic project | 19/19 pytest | Passing |
+| 25 | [**distributed-rate-limiter-idempotency-kit**](https://github.com/lois4801/distributed-rate-limiter-idempotency-kit) | Software Engineering (SWE) distributed resilience: token-bucket & sliding-window rate limiters, transactional outbox, idempotency-key store, ETag optimistic concurrency control, circuit breaker with full-jitter backoff, and opaque cursor pagination | Standalone synthetic project | 11/11 pytest | Passing |
+| 26 | [**genai-structured-evals-promptops-kit**](https://github.com/lois4801/genai-structured-evals-promptops-kit) | Generative AI (Gen AI) PromptOps & evals: versioned prompt registry with semantic diffing, JSON Schema structured-output validator & deterministic repair loop, debiased pairwise LLM-as-a-Judge with Cohen's Kappa, and golden-set regression CI gate | Standalone synthetic project | 7/7 pytest | Passing |
+| 27 | [**agentic-state-graph-sandbox-kit**](https://github.com/lois4801/agentic-state-graph-sandbox-kit) | Agentic Systems orchestration & sandboxing: durable checkpointing DAG state graph with replay, supervisor-worker delegation, episodic/semantic memory compaction, capability-scoped tool sandbox with prompt-injection taint tracking, and trajectory evaluator | Standalone synthetic project | 6/6 pytest | Passing |
+| 28 | [**ai-retrieval-reranker-context-kit**](https://github.com/lois4801/ai-retrieval-reranker-context-kit) | AI Engineering retrieval & context: multi-table LSH approximate vector index, Okapi BM25 + dense Reciprocal Rank Fusion (RRF), pairwise reranker, token-budget context packer with citation grounding verification, and Recall@K / MRR / NDCG@K suite | Standalone synthetic project | 4/4 pytest | Passing |
+| 29 | [**ml-calibration-forecasting-pipeline-kit**](https://github.com/lois4801/ml-calibration-forecasting-pipeline-kit) | Machine Learning (ML) calibration & forecasting: Platt scaling, PAVA isotonic calibration, ECE & Brier score, split conformal prediction intervals, leak-free walk-forward time-series splits, Holt linear forecasting, anomaly detection, and SHA-256 artifact manifests | Standalone synthetic project | 4/4 pytest | Passing |
+| 30 | [**fde-customer-onboarding-diagnostics-kit**](https://github.com/lois4801/fde-customer-onboarding-diagnostics-kit) | Forward Deployed Engineering (FDE) onboarding & diagnostics: declarative deployment spec validator, pre-flight environment/TLS/schema/quota diagnostics CLI, synthetic anonymizer, schema-migration dry-run diff engine, and go-live readiness scorecard | Standalone synthetic project | 5/5 pytest | Passing |
 
 The commercial Lodeeka applications stay private. These public repositories contain the generic utility layer only, with no private Lodeeka source code, credentials, or customer data.
 
@@ -119,7 +125,7 @@ The commercial Lodeeka applications stay private. These public repositories cont
 
 ## 4B. Earlier Analytics, GIS, Business Intelligence, and AWS Projects
 
-These **6 earlier public projects** demonstrate Geographic Information System (GIS), data analytics, Business Intelligence (BI), safety analysis, and Amazon Web Services (AWS) work. They are listed separately from the 24 proof repositories above.
+These **6 earlier public projects** demonstrate Geographic Information System (GIS), data analytics, Business Intelligence (BI), safety analysis, and Amazon Web Services (AWS) work. They are listed separately from the 30 proof repositories above.
 
 | Earlier public repository | What it demonstrates |
 | --- | --- |
