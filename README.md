@@ -82,9 +82,9 @@ Each standalone package below extracts a generic, zero-private-IP building block
 ---
 
 
-## 4A. Complete 30-Repo Master Index
+## 4A. Complete 31-Repo Master Index
 
-This index lists all **30 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
+This index lists all **31 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
 
 | # | Public repository | What a reviewer can study | Live mapping | Verified tests | GitHub Actions CI on main |
 | --- | --- | --- | --- | --- | --- |
@@ -118,6 +118,7 @@ This index lists all **30 public proof repositories** under lois4801, with live 
 | 28 | [**ai-retrieval-reranker-context-kit**](https://github.com/lois4801/ai-retrieval-reranker-context-kit) | AI Engineering retrieval & context: multi-table LSH approximate vector index, Okapi BM25 + dense Reciprocal Rank Fusion (RRF), pairwise reranker, token-budget context packer with citation grounding verification, and Recall@K / MRR / NDCG@K suite | Standalone synthetic project | 4/4 pytest | Passing |
 | 29 | [**ml-calibration-forecasting-pipeline-kit**](https://github.com/lois4801/ml-calibration-forecasting-pipeline-kit) | Machine Learning (ML) calibration & forecasting: Platt scaling, PAVA isotonic calibration, ECE & Brier score, split conformal prediction intervals, leak-free walk-forward time-series splits, Holt linear forecasting, anomaly detection, and SHA-256 artifact manifests | Standalone synthetic project | 4/4 pytest | Passing |
 | 30 | [**fde-customer-onboarding-diagnostics-kit**](https://github.com/lois4801/fde-customer-onboarding-diagnostics-kit) | Forward Deployed Engineering (FDE) onboarding & diagnostics: declarative deployment spec validator, pre-flight environment/TLS/schema/quota diagnostics CLI, synthetic anonymizer, schema-migration dry-run diff engine, and go-live readiness scorecard | Standalone synthetic project | 5/5 pytest | Passing |
+| 31 | [**ai-systems-engineering-capstone-kit**](https://github.com/lois4801/ai-systems-engineering-capstone-kit) | Unified 6-role capstone toolkit: consistent hashing, Raft leader election, canary SLO rollback (SWE); bandits, MMR, IPW/DiD/uplift (ML); DPO curation, speculative decoding, multimodal routing (Gen AI); streaming PII guardrail, model tiering, active learning (AI); beam tree planner, DOM grounding, swarm quorum (Agentic); ROI modeler, blameless postmortems, QBR scorecards (FDE) | Standalone synthetic project | 37/37 pytest | Passing |
 
 The commercial Lodeeka applications stay private. These public repositories contain the generic utility layer only, with no private Lodeeka source code, credentials, or customer data.
 
@@ -125,7 +126,7 @@ The commercial Lodeeka applications stay private. These public repositories cont
 
 ## 4B. Earlier Analytics, GIS, Business Intelligence, and AWS Projects
 
-These **6 earlier public projects** demonstrate Geographic Information System (GIS), data analytics, Business Intelligence (BI), safety analysis, and Amazon Web Services (AWS) work. They are listed separately from the 30 proof repositories above.
+These **6 earlier public projects** demonstrate Geographic Information System (GIS), data analytics, Business Intelligence (BI), safety analysis, and Amazon Web Services (AWS) work. They are listed separately from the 31 proof repositories above.
 
 | Earlier public repository | What it demonstrates |
 | --- | --- |
