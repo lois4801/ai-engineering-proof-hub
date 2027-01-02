@@ -98,9 +98,9 @@ Public flagship repositories across **7 production languages and infrastructure 
 
 ---
 
-## 4A. Complete 40-Repo Master Index
+## 4A. Complete 44-Repo Master Index
 
-This index lists all **37 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
+This index lists all **44 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
 
 | # | Public repository | Language | What a reviewer can study | Live mapping | Verified tests | GitHub Actions CI on main |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -144,6 +144,10 @@ This index lists all **37 public proof repositories** under lois4801, with live 
 | 38 | [**multimodal-langgraph-vector-hub**](https://github.com/lois4801/multimodal-langgraph-vector-hub) | Python | Unified PDF, HTML, image, and audio perception into native FAISS + Pinecone/Weaviate/Azure AI Search adapters, LangGraph, HF/PEFT LoRA, and RAGAS/DeepEval gates | [Skill-Proof Lab](https://proof.lodeeka.com) | 30/30 pytest | Passing |
 | 39 | [**graphql-enterprise-ai-gateway**](https://github.com/lois4801/graphql-enterprise-ai-gateway) | Python | Strawberry GraphQL + FastAPI Queries, Mutations, and WebSocket Subscriptions with DataLoader batching (16 -> 2), depth/cost/RBAC guards, and 8-stage Jenkinsfile | [Skill-Proof Lab](https://proof.lodeeka.com) | 32/32 pytest | Passing |
 | 40 | [**ml-explainability-fairness-lab**](https://github.com/lois4801/ml-explainability-fairness-lab) | Python | Real SHAP global/local attributions (< 3e-14 additivity error), LIME surrogate explanations, and before/after fairness mitigation (80% rule 0.186 -> 0.837 PASS) | [Skill-Proof Lab](https://proof.lodeeka.com) | 32/32 pytest | Passing |
+| 41 | [**agentic-code-repair-studio**](https://github.com/lois4801/agentic-code-repair-studio) | Python | AI coding agents and agentic developer tools: Abstract Syntax Tree (AST) symbol graph with BM25 code search (0.692 ms average), AST-aware unified-diff patch synthesizer (0.637 ms average), sandboxed test-fix loop with rollback (8/8 repairs, 100% repair rate, 87.5% pass@1, 1.25 average iterations), and an AST safety gate (100% pass), plus TypeScript, Go, Java 21, C11, C#/.NET 8, and SQLite SQL ports | Standalone synthetic project | 31/31 pytest | Passing |
+| 42 | [**event-streaming-broker-mesh**](https://github.com/lois4801/event-streaming-broker-mesh) | Python | Event streaming brokers (Kafka and NATS JetStream): MurmurHash3 and consistent-hash partitioned broker (60,738 events/sec, 0.011 ms p50), Kafka and NATS adapters with wildcard subscriptions and Confluent framing, versioned Schema Registry with backward-compatibility checks, dead-letter queue with exponential backoff, 100% poison-pill isolation and redrive, and non-destructive offset and timestamp replay (4.39M events/sec), plus 6 polyglot ports | Standalone synthetic project | 32/32 pytest | Passing |
+| 43 | [**bdd-contract-chaos-suite**](https://github.com/lois4801/bdd-contract-chaos-suite) | Python | Testing depth: 8 Gherkin behavior scenarios run with pytest-bdd, a Pact-style consumer-driven contract verifier (36 assertions, 3/3 breaking regressions caught), and 5/5 chaos and fault-injection drills (100.0% fallback success under a 50% HTTP 503 storm, 37.3 ms mean time to recovery), plus 6 polyglot ports | Standalone synthetic project | 31/31 pytest | Passing |
+| 44 | [**active-learning-annotation-hub**](https://github.com/lois4801/active-learning-annotation-hub) | Python | Data labelling and active-learning annotation pipeline: 4 uncertainty and diversity samplers (45.45% label savings, 96 active vs. 176 random labels to reach 95% accuracy; 96.67% accuracy, 0.9664 macro-F1), a human-in-the-loop priority lease queue, exact Cohen's kappa (0.8002) and Fleiss' kappa (0.8000 -> 0.9111 after adjudication), and immutable SHA-256 golden-dataset promotion (0.14 ms), plus 6 polyglot ports | Standalone synthetic project | 32/32 pytest | Passing |
 
 ### Additional Observability and Machine Learning Proof
 
