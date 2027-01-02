@@ -82,9 +82,25 @@ Each standalone package below extracts a generic, zero-private-IP building block
 ---
 
 
-## 4A. Complete 34-Repo Master Index
+## Multi-Language Engineering Stack
 
-This index lists all **34 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
+Public flagship repositories across **7 production languages and infrastructure stacks** — click any native repo to inspect source code, CI workflows, and automated tests:
+
+| Language / Stack | Native Flagship Repository | Verified Tests | Role Tracks |
+| :--- | :--- | :--- | :--- |
+| **Python 3.10+** | [**ai-systems-engineering-capstone-kit**](https://github.com/lois4801/ai-systems-engineering-capstone-kit) *(+ 30 Python repos)* | 37/37 pytest | AI, ML, Gen AI, Agentic, SWE, FDE |
+| **TypeScript 5.7** | [**ts-agentic-streaming-sdk-kit**](https://github.com/lois4801/ts-agentic-streaming-sdk-kit) | 24/24 node:test | FDE, Agentic Systems, Full-Stack AI |
+| **Go 1.22+** | [**go-ai-gateway-rate-limiter**](https://github.com/lois4801/go-ai-gateway-rate-limiter) | 21/21 go test -race | SWE, High-Throughput AI Infra |
+| **Java 21 LTS** | [**java-enterprise-ai-workflow-engine**](https://github.com/lois4801/java-enterprise-ai-workflow-engine) | 24/24 JDK 21 + JUnit 5 | Enterprise SWE, FDE, Regulated Systems |
+| **C# / .NET 8** | [**dotnet-ai-adapter-kit**](https://github.com/lois4801/dotnet-ai-adapter-kit) | 13/13 dotnet test | Enterprise SWE, FDE |
+| **SQL / dbt** | [**sql-dbt-data-quality-kit**](https://github.com/lois4801/sql-dbt-data-quality-kit) | 22/22 pytest + dbt | Analytics, Data & AI Engineering |
+| **Terraform HCL** | [**multicloud-ai-terraform-iac**](https://github.com/lois4801/multicloud-ai-terraform-iac) | 24/24 pytest + HCL | Multi-Cloud Infra & FinOps |
+
+---
+
+## 4A. Complete 37-Repo Master Index
+
+This index lists all **37 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
 
 | # | Public repository | What a reviewer can study | Live mapping | Verified tests | GitHub Actions CI on main |
 | --- | --- | --- | --- | --- | --- |
@@ -139,7 +155,7 @@ The commercial Lodeeka applications stay private. These public repositories cont
 
 ## 4B. Earlier Analytics, GIS, Business Intelligence, and AWS Projects
 
-These **6 earlier public projects** demonstrate Geographic Information System (GIS), data analytics, Business Intelligence (BI), safety analysis, and Amazon Web Services (AWS) work. They are listed separately from the 34 proof repositories above.
+These **6 earlier public projects** demonstrate Geographic Information System (GIS), data analytics, Business Intelligence (BI), safety analysis, and Amazon Web Services (AWS) work. They are listed separately from the 37 proof repositories above.
 
 | Earlier public repository | What it demonstrates |
 | --- | --- |
