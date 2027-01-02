@@ -9,7 +9,7 @@
 
 **Jay Lois — Flagship 12-Domain Artificial Intelligence (AI), Machine Learning (ML), Forward Deployed Engineering (FDE), Generative AI (Gen AI), and Software Engineering (SWE) Technical Proof Dossier.**
 
-Live Portfolio Hub: [engrjaylois.lodeeka.com](https://engrjaylois.lodeeka.com) · Live Platform: [lodeeka.com](https://lodeeka.com/) · Agile Delivery Log: [engrjaylois.lodeeka.com/#agile-delivery](https://engrjaylois.lodeeka.com/#agile-delivery) · Sprint Board: [Notion Sprint Board](https://app.notion.com/p/4476084bf28d817cb4c4d323838fe22a)
+Live Portfolio Hub: [engrjaylois.lodeeka.com](https://engrjaylois.lodeeka.com) · Interactive Skill-Proof Lab: [proof.lodeeka.com](https://proof.lodeeka.com) · Live Platform: [lodeeka.com](https://lodeeka.com/) · Agile Delivery Log: [engrjaylois.lodeeka.com/#agile-delivery](https://engrjaylois.lodeeka.com/#agile-delivery) · Sprint Board: [Notion Sprint Board](https://app.notion.com/p/4476084bf28d817cb4c4d323838fe22a)
 
 ---
 
@@ -88,7 +88,7 @@ Public flagship repositories across **7 production languages and infrastructure 
 
 | Language / Stack | Native Flagship Repository | Verified Tests | Role Tracks |
 | :--- | :--- | :--- | :--- |
-| **Python 3.10+** | [**ai-systems-engineering-capstone-kit**](https://github.com/lois4801/ai-systems-engineering-capstone-kit) *(+ 30 Python repos)* | 37/37 pytest | AI, ML, Gen AI, Agentic, SWE, FDE |
+| **Python 3.10+** | [**ai-systems-engineering-capstone-kit**](https://github.com/lois4801/ai-systems-engineering-capstone-kit) *(+ 33 Python repos)* | 37/37 pytest | AI, ML, Gen AI, Agentic, SWE, FDE |
 | **TypeScript 5.7** | [**ts-agentic-streaming-sdk-kit**](https://github.com/lois4801/ts-agentic-streaming-sdk-kit) | 24/24 node:test | FDE, Agentic Systems, Full-Stack AI |
 | **Go 1.22+** | [**go-ai-gateway-rate-limiter**](https://github.com/lois4801/go-ai-gateway-rate-limiter) | 21/21 go test -race | SWE, High-Throughput AI Infra |
 | **Java 21 LTS** | [**java-enterprise-ai-workflow-engine**](https://github.com/lois4801/java-enterprise-ai-workflow-engine) | 24/24 JDK 21 + JUnit 5 | Enterprise SWE, FDE, Regulated Systems |
@@ -98,7 +98,7 @@ Public flagship repositories across **7 production languages and infrastructure 
 
 ---
 
-## 4A. Complete 37-Repo Master Index
+## 4A. Complete 40-Repo Master Index
 
 This index lists all **37 public proof repositories** under lois4801, with live links and verified test counts. GitHub Actions Continuous Integration (CI) on main was checked and passing for each repository.
 
@@ -141,6 +141,9 @@ This index lists all **37 public proof repositories** under lois4801, with live 
 | 35 | [**ts-agentic-streaming-sdk-kit**](https://github.com/lois4801/ts-agentic-streaming-sdk-kit) | TypeScript | TypeScript agentic streaming SDK: chunk-safe Server-Sent Events (SSE) and NDJSON parsing, incremental Personal Information (PII) redaction, allowlisted Human-in-the-Loop (HITL) tool dispatch, circuit breaker, and bounded session memory | Standalone synthetic project | 24/24 node:test | Passing |
 | 36 | [**go-ai-gateway-rate-limiter**](https://github.com/lois4801/go-ai-gateway-rate-limiter) | Go | Go AI gateway infrastructure: race-free sharded token-bucket and sliding-window rate limiters, weighted failover routing, payload-verified idempotency middleware, and JSON telemetry | Standalone synthetic project | 21/21 go test -race | Passing |
 | 37 | [**java-enterprise-ai-workflow-engine**](https://github.com/lois4801/java-enterprise-ai-workflow-engine) | Java 21 | Java 21 enterprise AI workflow engine: immutable directed acyclic graph (DAG) Saga orchestration with rollback compensation, tenant role-based access control (RBAC), SHA-256 tamper-evident audit ledger, and Service Level Agreement (SLA) escalation evaluation | Standalone synthetic project | 24/24 Java 21 | Passing |
+| 38 | [**multimodal-langgraph-vector-hub**](https://github.com/lois4801/multimodal-langgraph-vector-hub) | Python | Unified PDF, HTML, image, and audio perception into native FAISS + Pinecone/Weaviate/Azure AI Search adapters, LangGraph, HF/PEFT LoRA, and RAGAS/DeepEval gates | [Skill-Proof Lab](https://proof.lodeeka.com) | 30/30 pytest | Passing |
+| 39 | [**graphql-enterprise-ai-gateway**](https://github.com/lois4801/graphql-enterprise-ai-gateway) | Python | Strawberry GraphQL + FastAPI Queries, Mutations, and WebSocket Subscriptions with DataLoader batching (16 -> 2), depth/cost/RBAC guards, and 8-stage Jenkinsfile | [Skill-Proof Lab](https://proof.lodeeka.com) | 32/32 pytest | Passing |
+| 40 | [**ml-explainability-fairness-lab**](https://github.com/lois4801/ml-explainability-fairness-lab) | Python | Real SHAP global/local attributions (< 3e-14 additivity error), LIME surrogate explanations, and before/after fairness mitigation (80% rule 0.186 -> 0.837 PASS) | [Skill-Proof Lab](https://proof.lodeeka.com) | 32/32 pytest | Passing |
 
 ### Additional Observability and Machine Learning Proof
 
